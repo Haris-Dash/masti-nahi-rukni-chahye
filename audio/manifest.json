@@ -1,0 +1,596 @@
+{
+ "aayein-meme": {
+  "file": "audio/aayein-meme.mp3",
+  "duration_s": 0.626,
+  "source_duration_s": 0.626,
+  "cut_short": false
+ },
+ "are-baap-re-yaad-aya": {
+  "file": "audio/are-baap-re-yaad-aya.mp3",
+  "duration_s": 1.548,
+  "source_duration_s": 1.718,
+  "cut_short": false
+ },
+ "bhai-yaha-kya-ho-rha-hai": {
+  "file": "audio/bhai-yaha-kya-ho-rha-hai.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.42,
+  "cut_short": true
+ },
+ "ye-kya-hai": {
+  "file": "audio/ye-kya-hai.mp3",
+  "duration_s": 3.042,
+  "source_duration_s": 3.042,
+  "cut_short": false
+ },
+ "ek-second": {
+  "file": "audio/ek-second.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 9.61,
+  "cut_short": true
+ },
+ "acha": {
+  "file": "audio/acha.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.355,
+  "cut_short": true
+ },
+ "nahi-1": {
+  "file": "audio/nahi-1.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 4.04,
+  "cut_short": false
+ },
+ "nahi-nahi-saluke-yaha-kuchh-to-gadbad-hai": {
+  "file": "audio/nahi-nahi-saluke-yaha-kuchh-to-gadbad-hai.mp3",
+  "duration_s": 2.577,
+  "source_duration_s": 2.577,
+  "cut_short": false
+ },
+ "is-ka-matlb-samjhy-daya": {
+  "file": "audio/is-ka-matlb-samjhy-daya.mp3",
+  "duration_s": 3.797,
+  "source_duration_s": 3.797,
+  "cut_short": false
+ },
+ "acha-ji-aisa-hai-kya": {
+  "file": "audio/acha-ji-aisa-hai-kya.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 4.918,
+  "cut_short": true
+ },
+ "acha-gee-hahaha": {
+  "file": "audio/acha-gee-hahaha.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 13.305,
+  "cut_short": true
+ },
+ "acha-hay-sahi-batao": {
+  "file": "audio/acha-hay-sahi-batao.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.759,
+  "cut_short": true
+ },
+ "baat-to-sahi-hai": {
+  "file": "audio/baat-to-sahi-hai.mp3",
+  "duration_s": 1.226,
+  "source_duration_s": 1.856,
+  "cut_short": false
+ },
+ "matlab-wo-alag-hi-level-ka-banda-tha": {
+  "file": "audio/matlab-wo-alag-hi-level-ka-banda-tha.mp3",
+  "duration_s": 1.947,
+  "source_duration_s": 1.959,
+  "cut_short": false
+ },
+ "gian-hain-aap": {
+  "file": "audio/gian-hain-aap.mp3",
+  "duration_s": 1.242,
+  "source_duration_s": 1.254,
+  "cut_short": false
+ },
+ "shabash-beta": {
+  "file": "audio/shabash-beta.mp3",
+  "duration_s": 3.197,
+  "source_duration_s": 3.527,
+  "cut_short": false
+ },
+ "kya-baat-hai-sir": {
+  "file": "audio/kya-baat-hai-sir.mp3",
+  "duration_s": 3.991,
+  "source_duration_s": 4.153,
+  "cut_short": false
+ },
+ "wow-kya-ladka-hai-very-handsome-boy": {
+  "file": "audio/wow-kya-ladka-hai-very-handsome-boy.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 9.009,
+  "cut_short": true
+ },
+ "miracle-miracle-akshay-kumar": {
+  "file": "audio/miracle-miracle-akshay-kumar.mp3",
+  "duration_s": 2.616,
+  "source_duration_s": 2.624,
+  "cut_short": false
+ },
+ "tu-samjha": {
+  "file": "audio/tu-samjha.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.28,
+  "cut_short": true
+ },
+ "jii-haan-sir": {
+  "file": "audio/jii-haan-sir.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 8.316,
+  "cut_short": true
+ },
+ "7-crore-kbc": {
+  "file": "audio/7-crore-kbc.mp3",
+  "duration_s": 3.096,
+  "source_duration_s": 3.096,
+  "cut_short": false
+ },
+ "paisa-hi-paisa-hogaya": {
+  "file": "audio/paisa-hi-paisa-hogaya.mp3",
+  "duration_s": 3.048,
+  "source_duration_s": 3.048,
+  "cut_short": false
+ },
+ "abhi-maja-ayega-na-bhidu": {
+  "file": "audio/abhi-maja-ayega-na-bhidu.mp3",
+  "duration_s": 3.525,
+  "source_duration_s": 3.715,
+  "cut_short": false
+ },
+ "abhi-maza-ayagga": {
+  "file": "audio/abhi-maza-ayagga.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 13.4,
+  "cut_short": true
+ },
+ "ab-tu-gaya-beta-ab-dekh-tu-puneet": {
+  "file": "audio/ab-tu-gaya-beta-ab-dekh-tu-puneet.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 19.152,
+  "cut_short": true
+ },
+ "ek-baar-milja-beta": {
+  "file": "audio/ek-baar-milja-beta.mp3",
+  "duration_s": 3.344,
+  "source_duration_s": 3.344,
+  "cut_short": false
+ },
+ "khel-khatam-beta": {
+  "file": "audio/khel-khatam-beta.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.385,
+  "cut_short": true
+ },
+ "le-beta": {
+  "file": "audio/le-beta.mp3",
+  "duration_s": 0.87,
+  "source_duration_s": 0.87,
+  "cut_short": false
+ },
+ "yeh-le-tehelka-omlette": {
+  "file": "audio/yeh-le-tehelka-omlette.mp3",
+  "duration_s": 0.639,
+  "source_duration_s": 0.639,
+  "cut_short": false
+ },
+ "level-sabke-niklege": {
+  "file": "audio/level-sabke-niklege.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.816,
+  "cut_short": true
+ },
+ "are-elvis-bhai-ke-aage-koi-bol-sakta-hai-kya": {
+  "file": "audio/are-elvis-bhai-ke-aage-koi-bol-sakta-hai-kya.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 8.638,
+  "cut_short": true
+ },
+ "bhai-bhai-bhai": {
+  "file": "audio/bhai-bhai-bhai.mp3",
+  "duration_s": 1.324,
+  "source_duration_s": 1.824,
+  "cut_short": false
+ },
+ "america-kya-kehta-tha": {
+  "file": "audio/america-kya-kehta-tha.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.13,
+  "cut_short": true
+ },
+ "aree-bas-kar-bhai": {
+  "file": "audio/aree-bas-kar-bhai.mp3",
+  "duration_s": 3.56,
+  "source_duration_s": 3.56,
+  "cut_short": false
+ },
+ "hat-be-r2h": {
+  "file": "audio/hat-be-r2h.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.29,
+  "cut_short": true
+ },
+ "abe-sale": {
+  "file": "audio/abe-sale.mp3",
+  "duration_s": 0.697,
+  "source_duration_s": 0.697,
+  "cut_short": false
+ },
+ "lekin-ye-sala": {
+  "file": "audio/lekin-ye-sala.mp3",
+  "duration_s": 2.505,
+  "source_duration_s": 2.717,
+  "cut_short": false
+ },
+ "chai-to-ekdum-bekaar-h": {
+  "file": "audio/chai-to-ekdum-bekaar-h.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.22,
+  "cut_short": true
+ },
+ "cheating-karta-hai-tu": {
+  "file": "audio/cheating-karta-hai-tu.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.773,
+  "cut_short": true
+ },
+ "jhoot-bolo": {
+  "file": "audio/jhoot-bolo.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 4.728,
+  "cut_short": true
+ },
+ "jis-raah-pe-tum-chal-rahe-ho": {
+  "file": "audio/jis-raah-pe-tum-chal-rahe-ho.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.664,
+  "cut_short": true
+ },
+ "iss-sajjan-ko-kya-takleef-hai-bhai": {
+  "file": "audio/iss-sajjan-ko-kya-takleef-hai-bhai.mp3",
+  "duration_s": 2.168,
+  "source_duration_s": 3.008,
+  "cut_short": false
+ },
+ "mai-nahi-dikhaunga": {
+  "file": "audio/mai-nahi-dikhaunga.mp3",
+  "duration_s": 1.947,
+  "source_duration_s": 1.947,
+  "cut_short": false
+ },
+ "ek-dum-se-waqt-badal-diya": {
+  "file": "audio/ek-dum-se-waqt-badal-diya.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 14.592,
+  "cut_short": true
+ },
+ "admi-garib-hona": {
+  "file": "audio/admi-garib-hona.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.696,
+  "cut_short": true
+ },
+ "jo-ghareeb-hona-admi": {
+  "file": "audio/jo-ghareeb-hona-admi.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 7.416,
+  "cut_short": true
+ },
+ "mujhe-apne-ghar-jana-hai": {
+  "file": "audio/mujhe-apne-ghar-jana-hai.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 4.458,
+  "cut_short": true
+ },
+ "ammi-bacha-la-re": {
+  "file": "audio/ammi-bacha-la-re.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 11.54,
+  "cut_short": true
+ },
+ "kyu-nahi-ho-rahi-padhai": {
+  "file": "audio/kyu-nahi-ho-rahi-padhai.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 9.912,
+  "cut_short": true
+ },
+ "family-dekhte-hain-nahi-to": {
+  "file": "audio/family-dekhte-hain-nahi-to.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 8.448,
+  "cut_short": true
+ },
+ "gali-bhaiya-mere-muh-se-nikal-gaye": {
+  "file": "audio/gali-bhaiya-mere-muh-se-nikal-gaye.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 7.0,
+  "cut_short": true
+ },
+ "iski-gurantee-mein-nhi-de-skta": {
+  "file": "audio/iski-gurantee-mein-nhi-de-skta.mp3",
+  "duration_s": 1.349,
+  "source_duration_s": 1.349,
+  "cut_short": false
+ },
+ "sparrowusa24-ouch": {
+  "file": "audio/sparrowusa24-ouch.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 9.125,
+  "cut_short": true
+ },
+ "ouch-ouch-ouch": {
+  "file": "audio/ouch-ouch-ouch.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.943,
+  "cut_short": true
+ },
+ "chalo": {
+  "file": "audio/chalo.mp3",
+  "duration_s": 1.239,
+  "source_duration_s": 1.44,
+  "cut_short": false
+ },
+ "chaloo": {
+  "file": "audio/chaloo.mp3",
+  "duration_s": 1.071,
+  "source_duration_s": 1.261,
+  "cut_short": false
+ },
+ "bhag-arjun": {
+  "file": "audio/bhag-arjun.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.302,
+  "cut_short": true
+ },
+ "chachaaa": {
+  "file": "audio/chachaaa.mp3",
+  "duration_s": 1.0,
+  "source_duration_s": 1.0,
+  "cut_short": false
+ },
+ "chacha-ahh": {
+  "file": "audio/chacha-ahh.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 7.338,
+  "cut_short": true
+ },
+ "chacha-phone-call": {
+  "file": "audio/chacha-phone-call.mp3",
+  "duration_s": 0.922,
+  "source_duration_s": 1.182,
+  "cut_short": false
+ },
+ "vaste-gana-hoiyeinnn": {
+  "file": "audio/vaste-gana-hoiyeinnn.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 4.19,
+  "cut_short": true
+ },
+ "vastegana-huyee-chacha": {
+  "file": "audio/vastegana-huyee-chacha.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 14.767,
+  "cut_short": true
+ },
+ "kuchu-puchu-tum-kaha-ho": {
+  "file": "audio/kuchu-puchu-tum-kaha-ho.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 9.752,
+  "cut_short": true
+ },
+ "chalti-firti-cocaine": {
+  "file": "audio/chalti-firti-cocaine.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 10.495,
+  "cut_short": true
+ },
+ "ek-baat-bolu-girl-voice": {
+  "file": "audio/ek-baat-bolu-girl-voice.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 10.449,
+  "cut_short": true
+ },
+ "oggy-maza-ara-he": {
+  "file": "audio/oggy-maza-ara-he.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 8.893,
+  "cut_short": true
+ },
+ "ohh-lele-lele": {
+  "file": "audio/ohh-lele-lele.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.949,
+  "cut_short": true
+ },
+ "kela-khaoooo-baba-sehgal": {
+  "file": "audio/kela-khaoooo-baba-sehgal.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 16.068,
+  "cut_short": true
+ },
+ "kelaaa": {
+  "file": "audio/kelaaa.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 9.208,
+  "cut_short": true
+ },
+ "tum-tum-tarao": {
+  "file": "audio/tum-tum-tarao.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 19.319,
+  "cut_short": true
+ },
+ "lelo-pudina": {
+  "file": "audio/lelo-pudina.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 8.16,
+  "cut_short": true
+ },
+ "oye-hoye-haye-haye": {
+  "file": "audio/oye-hoye-haye-haye.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 10.867,
+  "cut_short": true
+ },
+ "alakh-sir-motivation": {
+  "file": "audio/alakh-sir-motivation.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 33.692,
+  "cut_short": true
+ },
+ "sochna-pdta-hai-re-hindustani-bhau": {
+  "file": "audio/sochna-pdta-hai-re-hindustani-bhau.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 9.404,
+  "cut_short": true
+ },
+ "nankhatai": {
+  "file": "audio/nankhatai.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.551,
+  "cut_short": true
+ },
+ "sheru-bhai": {
+  "file": "audio/sheru-bhai.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 13.026,
+  "cut_short": true
+ },
+ "raja-gujjar-12": {
+  "file": "audio/raja-gujjar-12.mp3",
+  "duration_s": 3.018,
+  "source_duration_s": 3.03,
+  "cut_short": false
+ },
+ "mistri-man-jao": {
+  "file": "audio/mistri-man-jao.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 16.881,
+  "cut_short": true
+ },
+ "ss-majak": {
+  "file": "audio/ss-majak.mp3",
+  "duration_s": 1.669,
+  "source_duration_s": 1.68,
+  "cut_short": false
+ },
+ "beta-rok-re-meme": {
+  "file": "audio/beta-rok-re-meme.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 6.13,
+  "cut_short": true
+ },
+ "saari-umar-main-joker": {
+  "file": "audio/saari-umar-main-joker.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 4.728,
+  "cut_short": true
+ },
+ "aag-amitabh": {
+  "file": "audio/aag-amitabh.mp3",
+  "duration_s": 0.84,
+  "source_duration_s": 2.13,
+  "cut_short": false
+ },
+ "fahhh": {
+  "file": "audio/fahhh.mp3",
+  "duration_s": 2.276,
+  "source_duration_s": 2.276,
+  "cut_short": false
+ },
+ "vine-boom": {
+  "file": "audio/vine-boom.mp3",
+  "duration_s": 1.255,
+  "source_duration_s": 1.255,
+  "cut_short": false
+ },
+ "bruh": {
+  "file": "audio/bruh.mp3",
+  "duration_s": 0.817,
+  "source_duration_s": 0.817,
+  "cut_short": false
+ },
+ "shocked-sound": {
+  "file": "audio/shocked-sound.mp3",
+  "duration_s": 1.416,
+  "source_duration_s": 1.416,
+  "cut_short": false
+ },
+ "haha-laugh": {
+  "file": "audio/haha-laugh.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 5.547,
+  "cut_short": true
+ },
+ "bone-crack": {
+  "file": "audio/bone-crack.mp3",
+  "duration_s": 1.068,
+  "source_duration_s": 1.068,
+  "cut_short": false
+ },
+ "huh-cat": {
+  "file": "audio/huh-cat.mp3",
+  "duration_s": 0.302,
+  "source_duration_s": 0.302,
+  "cut_short": false
+ },
+ "sad-violin": {
+  "file": "audio/sad-violin.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 4.551,
+  "cut_short": true
+ },
+ "anime-wow": {
+  "file": "audio/anime-wow.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 4.18,
+  "cut_short": true
+ },
+ "punch-hit": {
+  "file": "audio/punch-hit.mp3",
+  "duration_s": 1.533,
+  "source_duration_s": 1.533,
+  "cut_short": false
+ },
+ "phone-ringing": {
+  "file": "audio/phone-ringing.mp3",
+  "duration_s": 4.0,
+  "source_duration_s": 17.241,
+  "cut_short": true
+ },
+ "sparrow-ouch-1": {
+  "file": "audio/sparrow-ouch-1.mp3",
+  "duration_s": 1.0,
+  "source_duration_s": 9.125,
+  "cut_short": false
+ },
+ "sparrow-ouch-2": {
+  "file": "audio/sparrow-ouch-2.mp3",
+  "duration_s": 0.5,
+  "source_duration_s": 9.125,
+  "cut_short": false
+ },
+ "sparrow-ouch-3": {
+  "file": "audio/sparrow-ouch-3.mp3",
+  "duration_s": 0.5,
+  "source_duration_s": 9.125,
+  "cut_short": false
+ },
+ "sparrow-ouch-4": {
+  "file": "audio/sparrow-ouch-4.mp3",
+  "duration_s": 0.5,
+  "source_duration_s": 9.125,
+  "cut_short": false
+ },
+ "sparrow-ouch-5": {
+  "file": "audio/sparrow-ouch-5.mp3",
+  "duration_s": 0.75,
+  "source_duration_s": 9.125,
+  "cut_short": false
+ }
+}
