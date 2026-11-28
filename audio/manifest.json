@@ -119,12 +119,6 @@
   "source_duration_s": 5.28,
   "cut_short": true
  },
- "jii-haan-sir": {
-  "file": "audio/jii-haan-sir.mp3",
-  "duration_s": 4.0,
-  "source_duration_s": 8.316,
-  "cut_short": true
- },
  "7-crore-kbc": {
   "file": "audio/7-crore-kbc.mp3",
   "duration_s": 3.096,
